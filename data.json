@@ -1,0 +1,240 @@
+{
+  "updatedAt": "2026-03-25 13:35:00",
+  "watchlist": [
+    {
+      "id": "2330.TW", "name": "台積電", "fullName": "台灣積體電路製造股份有限公司",
+      "price": 1845, "change": 35, "changePercent": 1.93,
+      "open": 1865, "high": 1875, "low": 1845, "prevClose": 1810,
+      "volume": 40916, "avgVolume5d": 42328, "avgPrice": 1857.88,
+      "turnoverAmount": 75985315000,
+      "w1": -0.27, "m1": -7.22, "m3": 22.58, "m6": 42.86, "y1": 19.42,
+      "industry": "晶圓代工",
+      "event": "6/11除息6.00元",
+      "bigOrderDiff": -1142595000
+    },
+    {
+      "id": "2454.TW", "name": "聯發科", "fullName": "聯發科技股份有限公司",
+      "price": 1620, "change": 0, "changePercent": 0.00,
+      "open": 1665, "high": 1665, "low": 1620, "prevClose": 1620,
+      "volume": 5834, "avgVolume5d": 7083, "avgPrice": 1638.56,
+      "turnoverAmount": 9554455000,
+      "w1": -3.57, "m1": -16.71, "m3": 19.23, "m6": 26.06, "y1": 15.48,
+      "industry": "IC設計",
+      "event": "7/7除息24.50元",
+      "bigOrderDiff": -128495000
+    },
+    {
+      "id": "AAPL.US", "name": "Apple", "fullName": "蘋果公司",
+      "price": 252.62, "change": 0.98, "changePercent": 0.39,
+      "open": 254.095, "high": 255, "low": 251.6, "prevClose": 251.64,
+      "volume": 28537706, "avgVolume5d": 0, "avgPrice": 253.37,
+      "turnoverAmount": 0,
+      "w1": 1.07, "m1": -7.88, "m3": -7.74, "m6": -1.65, "y1": -7.08,
+      "industry": "消費電子",
+      "event": "",
+      "bigOrderDiff": 7888425
+    },
+    {
+      "id": "NVDA.US", "name": "NVIDIA", "fullName": "輝達公司",
+      "price": 178.68, "change": 3.48, "changePercent": 1.99,
+      "open": 177.1, "high": 181.22, "low": 176.85, "prevClose": 175.2,
+      "volume": 163002989, "avgVolume5d": 0, "avgPrice": 179.26,
+      "turnoverAmount": 0,
+      "w1": -0.95, "m1": -8.63, "m3": -5.26, "m6": 0.56, "y1": -4.19,
+      "industry": "半導體/GPU",
+      "event": "",
+      "bigOrderDiff": 140042917
+    },
+    {
+      "id": "TSLA.US", "name": "Tesla", "fullName": "特斯拉公司",
+      "price": 385.95, "change": 2.92, "changePercent": 0.76,
+      "open": 389.99, "high": 396.23, "low": 385.01, "prevClose": 383.03,
+      "volume": 55061968, "avgVolume5d": 0, "avgPrice": 390.10,
+      "turnoverAmount": 0,
+      "w1": -1.74, "m1": -7.53, "m3": -20.49, "m6": -8.84, "y1": -14.18,
+      "industry": "電動車",
+      "event": "",
+      "bigOrderDiff": 50859541
+    }
+  ],
+  "market": {
+    "taiex": {
+      "name": "加權指數", "value": 22439.11, "change": 826.87, "changePercent": 2.54,
+      "turnover": "6247.11億", "up": 1041, "limitUp": 30, "down": 204, "limitDown": 1
+    },
+    "otc": {
+      "name": "櫃買指數", "value": 324.87, "change": 12.13, "changePercent": 3.88,
+      "turnover": "1606.35億", "up": 908, "limitUp": 48, "down": 217, "limitDown": 0
+    }
+  },
+  "sectors": {
+    "strong": [
+      { "name": "電子零組件", "change": 6.82, "leader": "欣興", "leaderChange": 10.00 },
+      { "name": "玻璃陶瓷", "change": 4.10, "leader": "台玻", "leaderChange": 4.43 },
+      { "name": "通信網路", "change": 3.93, "leader": "眾達-KY", "leaderChange": 9.92 }
+    ],
+    "weak": [
+      { "name": "居家生活", "change": -6.54, "leader": "億豐", "leaderChange": -6.68 },
+      { "name": "橡膠", "change": -1.13, "leader": "台橡", "leaderChange": -2.29 },
+      { "name": "油電燃氣", "change": -0.93, "leader": "山隆", "leaderChange": -6.46 }
+    ],
+    "themes": {
+      "strong": [
+        { "name": "IC載板", "change": 9.88, "leader": "欣興", "leaderChange": 10.00 },
+        { "name": "先進封測", "change": 8.72, "leader": "辛耘", "leaderChange": 9.96 },
+        { "name": "3D感測", "change": 8.11, "leader": "訊芯-KY", "leaderChange": 10.00 }
+      ],
+      "bigBuyerTop": [
+        { "name": "BBU概念", "amount": "108.10億", "change": 4.07, "leader": "台達電", "leaderChange": 9.54 },
+        { "name": "矽光概念", "amount": "101.87億", "change": 6.17, "leader": "智邦", "leaderChange": 9.77 },
+        { "name": "5G基礎建設", "amount": "84.91億", "change": 6.09, "leader": "台達電", "leaderChange": 9.54 }
+      ]
+    }
+  },
+  "ranking": {
+    "strongStocks": [
+      { "id": "5291.TW", "name": "邑昇", "price": 73.7, "change": 6.7, "changePercent": 10.00 },
+      { "id": "3037.TW", "name": "欣興", "price": 506, "change": 46, "changePercent": 10.00 },
+      { "id": "3081.TW", "name": "聯亞", "price": 1540, "change": 140, "changePercent": 10.00 },
+      { "id": "6451.TW", "name": "訊芯-KY", "price": 319, "change": 29, "changePercent": 10.00 },
+      { "id": "4720.TW", "name": "德淵", "price": 18.15, "change": 1.65, "changePercent": 10.00 }
+    ],
+    "volumeLeaders": [
+      { "id": "6770.TW", "name": "力積電", "price": 65, "change": 2.3, "changePercent": 3.67 },
+      { "id": "3481.TW", "name": "群創", "price": 25.65, "change": 1.15, "changePercent": 4.69 },
+      { "id": "2344.TW", "name": "華邦電", "price": 98.2, "change": -1.3, "changePercent": -1.31 },
+      { "id": "2367.TW", "name": "燿華", "price": 75.1, "change": 6.8, "changePercent": 9.96 },
+      { "id": "1802.TW", "name": "台玻", "price": 54.2, "change": 2.3, "changePercent": 4.43 }
+    ],
+    "turnoverLeaders": [
+      { "id": "2330.TW", "name": "台積電", "price": 1845, "change": 35, "changePercent": 1.93 },
+      { "id": "2308.TW", "name": "台達電", "price": 1550, "change": 135, "changePercent": 9.54 },
+      { "id": "2408.TW", "name": "南亞科", "price": 226.5, "change": 10.0, "changePercent": 4.62 },
+      { "id": "2344.TW", "name": "華邦電", "price": 98.2, "change": -1.3, "changePercent": -1.31 },
+      { "id": "6770.TW", "name": "力積電", "price": 65, "change": 2.3, "changePercent": 3.67 }
+    ]
+  },
+  "institutional": {
+    "foreignBuy": [
+      { "name": "群益台灣精選高息", "code": "00919", "shares": 23930, "amount": "5.45億" },
+      { "name": "華通", "code": "2313", "shares": 23164, "amount": "52.57億" },
+      { "name": "燿華", "code": "2367", "shares": 14536, "amount": "10.71億" },
+      { "name": "富喬", "code": "1815", "shares": 13330, "amount": "14.19億" },
+      { "name": "鴻海", "code": "2317", "shares": 9605, "amount": "19.13億" }
+    ],
+    "foreignSell": [
+      { "name": "華邦電", "code": "2344", "shares": 56510, "amount": "56.42億" },
+      { "name": "力積電", "code": "6770", "shares": 22096, "amount": "14.20億" },
+      { "name": "瑞軒", "code": "2489", "shares": 15874, "amount": "5.24億" },
+      { "name": "友達", "code": "2409", "shares": 12522, "amount": "1.88億" },
+      { "name": "中石化", "code": "1314", "shares": 9676, "amount": "0.79億" }
+    ],
+    "trustBuy": [
+      { "name": "富邦科技", "code": "0052", "shares": 5000, "amount": "2.26億" },
+      { "name": "元大金", "code": "2885", "shares": 4924, "amount": "2.26億" },
+      { "name": "富喬", "code": "1815", "shares": 4487, "amount": "4.78億" },
+      { "name": "世界", "code": "5347", "shares": 1870, "amount": "2.30億" },
+      { "name": "順達", "code": "3211", "shares": 1794, "amount": "6.19億" }
+    ],
+    "trustSell": [
+      { "name": "野村臺灣新科技50", "code": "00935", "shares": 3917, "amount": "1.49億" },
+      { "name": "神基", "code": "3005", "shares": 3806, "amount": "4.36億" },
+      { "name": "元大台灣50", "code": "0050", "shares": 3670, "amount": "2.80億" },
+      { "name": "華邦電", "code": "2344", "shares": 2755, "amount": "2.75億" },
+      { "name": "裕融", "code": "9941", "shares": 2684, "amount": "2.09億" }
+    ]
+  },
+  "financials": {
+    "2330.TW": {
+      "eps": [
+        { "date": "Q4'25", "value": 19.51 },
+        { "date": "Q3'25", "value": 17.44 },
+        { "date": "Q2'25", "value": 15.36 },
+        { "date": "Q1'25", "value": 13.95 }
+      ],
+      "epsYearly": { "2025": 66.26, "2024": 45.25 },
+      "roe": 35.06,
+      "roePrev": 30.04,
+      "revenue": [
+        { "date": "2026/02", "value": 3176.57, "yoy": 22.17 },
+        { "date": "2026/01", "value": 4012.55, "yoy": 36.81 },
+        { "date": "2025/12", "value": 3350.04, "yoy": 20.43 }
+      ],
+      "unit": "億"
+    },
+    "2454.TW": {
+      "eps": [
+        { "date": "Q4'25", "value": 14.40 },
+        { "date": "Q3'25", "value": 15.84 },
+        { "date": "Q2'25", "value": 17.50 },
+        { "date": "Q1'25", "value": 18.43 }
+      ],
+      "epsYearly": { "2025": 66.16, "2024": 66.92 },
+      "roe": 26.07,
+      "roePrev": 27.50,
+      "revenue": [
+        { "date": "2026/02", "value": 389.54, "yoy": -15.63 },
+        { "date": "2026/01", "value": 469.77, "yoy": -8.15 },
+        { "date": "2025/12", "value": 512.66, "yoy": 22.99 }
+      ],
+      "unit": "億"
+    },
+    "AAPL.US": {
+      "eps": [
+        { "date": "Q1'26", "value": 2.84 },
+        { "date": "Q4'25", "value": 1.84 },
+        { "date": "Q3'25", "value": 1.57 },
+        { "date": "Q2'25", "value": 1.65 }
+      ],
+      "epsYearly": { "2025": 7.46, "2024": 6.08 },
+      "roe": 151.91,
+      "roePrev": 164.59,
+      "revenue": [],
+      "unit": "USD"
+    },
+    "NVDA.US": {
+      "eps": [
+        { "date": "Q4'26", "value": 1.76 },
+        { "date": "Q3'26", "value": 1.30 },
+        { "date": "Q2'26", "value": 1.08 },
+        { "date": "Q1'26", "value": 0.76 }
+      ],
+      "epsYearly": { "2026": 4.90, "2025": 2.94 },
+      "roe": 76.33,
+      "roePrev": 91.87,
+      "revenue": [],
+      "unit": "USD"
+    },
+    "TSLA.US": {
+      "eps": [
+        { "date": "Q4'25", "value": 0.24 },
+        { "date": "Q3'25", "value": 0.39 },
+        { "date": "Q2'25", "value": 0.33 },
+        { "date": "Q1'25", "value": 0.12 }
+      ],
+      "epsYearly": { "2025": 1.08, "2024": 2.04 },
+      "roe": 4.66,
+      "roePrev": 9.72,
+      "revenue": [],
+      "unit": "USD"
+    }
+  },
+  "news": [
+    { "stock": "2330.TW", "name": "台積電", "date": "03/26", "headline": "中東局勢影響 台股續高檔整理" },
+    { "stock": "2330.TW", "name": "台積電", "date": "03/26", "headline": "外資回補 台積電、台達電強勢" },
+    { "stock": "2330.TW", "name": "台積電", "date": "03/26", "headline": "Arm揮軍AI基建 引爆半導體新變局" },
+    { "stock": "2330.TW", "name": "台積電", "date": "03/26", "headline": "12檔WWDC概念股 外資大敲" },
+    { "stock": "2454.TW", "name": "聯發科", "date": "03/26", "headline": "Arm揮軍AI基建 引爆半導體新變局" },
+    { "stock": "2454.TW", "name": "聯發科", "date": "03/25", "headline": "切入AI五層蛋糕股 4月易漲傳產股出列" },
+    { "stock": "AAPL.US", "name": "Apple", "date": "03/26", "headline": "Arm揮軍AI基建 引爆半導體新變局" },
+    { "stock": "AAPL.US", "name": "Apple", "date": "03/26", "headline": "蘋果地圖服務擬引進付費廣告" },
+    { "stock": "AAPL.US", "name": "Apple", "date": "03/25", "headline": "蘋果推Apple Business整合式平台 擴張企業服務" },
+    { "stock": "AAPL.US", "name": "Apple", "date": "03/25", "headline": "WWDC26 將為 Siri 帶來大改版，傳 iOS 27 將加入獨立 App" },
+    { "stock": "NVDA.US", "name": "NVIDIA", "date": "03/26", "headline": "OpenAI融資額破1,200億美元" },
+    { "stock": "NVDA.US", "name": "NVIDIA", "date": "03/25", "headline": "川普籌組科技顧問團 科技巨頭齊入列" },
+    { "stock": "NVDA.US", "name": "NVIDIA", "date": "03/25", "headline": "馬斯克打造Terafab 開出年薪700多萬元？向台灣半導體人才招手" },
+    { "stock": "TSLA.US", "name": "Tesla", "date": "03/26", "headline": "美國需求減少 Sony/本田中止電動車研發/銷售" },
+    { "stock": "TSLA.US", "name": "Tesla", "date": "03/25", "headline": "馬斯克打造Terafab 開出年薪700多萬元？向台灣半導體人才招手" },
+    { "stock": "TSLA.US", "name": "Tesla", "date": "03/25", "headline": "Google、亞馬遜加速布局機器人市場" }
+  ]
+}
